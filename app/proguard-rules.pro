@@ -1,0 +1,3 @@
+-keep class com.google.android.libraries.maps.** { *; }
+-keep interface com.google.android.libraries.maps.** { *; }
+-dontwarn com.google.android.libraries.maps.**
